@@ -1,0 +1,50 @@
+{
+  "name": "alias-handler",
+  "version": "0.1.0",
+  "description": "A smart CLI alias manager for myself and other frontend devs",
+  "bin": {
+    "alias-handler": "./bin/alias-handler.js",
+    "ah": "./bin/alias-handler.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "chalk": "5.3.0",
+    "commander": "11.1.0",
+    "inquirer": "9.2.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.31.0",
+    "eslint": "9.31.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-prettier": "5.5.3",
+    "prettier": "3.6.2"
+  },
+  "keywords": [
+    "cli",
+    "command-line",
+    "alias",
+    "alias manager",
+    "alias handler",
+    "npm",
+    "npm scripts",
+    "frontend",
+    "developer tools",
+    "productivity",
+    "automation",
+    "node",
+    "nodejs",
+    "terminal"
+  ],
+  "author": "Joshua Liley"
+}
